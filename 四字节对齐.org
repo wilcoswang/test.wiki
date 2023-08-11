@@ -12,3 +12,4 @@ int main()
     ccc.c = 8;
     cout<<sizeof(Temp);
 }`
+![image](https://github.com/wilcoswang/test/assets/141984932/8b56458c-0e01-449c-9a3b-f1de8009624d)
